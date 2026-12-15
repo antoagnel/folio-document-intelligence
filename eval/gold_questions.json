@@ -1,0 +1,762 @@
+[
+  {
+    "question_id": "Q01",
+    "question": "Who are the Client and Provider in V1?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Alder Press Ltd is the Client and Birch Index Ltd is the Provider.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V1.pdf",
+        "version_label": "V1",
+        "page": 1,
+        "clause_id": "1",
+        "quote": "Alder Press Ltd (Client) engages Birch Index Ltd (Provider).",
+        "bbox": [98, 168, 391, 185]
+      }
+    ]
+  },
+  {
+    "question_id": "Q02",
+    "question": "When does the V3 agreement start?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "1 April 2026.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 1,
+        "clause_id": "2",
+        "quote": "The agreement runs for 12 months starting on 1 April 2026.",
+        "bbox": [98, 244, 385, 261]
+      }
+    ]
+  },
+  {
+    "question_id": "Q03",
+    "question": "How long is the term in V2?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "12 months.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V2.pdf",
+        "version_label": "V2",
+        "page": 1,
+        "clause_id": "2",
+        "quote": "The agreement runs for 12 months starting on 1 April 2026.",
+        "bbox": [98, 244, 385, 261]
+      }
+    ]
+  },
+  {
+    "question_id": "Q04",
+    "question": "What work does the Provider agree to do in V1?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Catalogue the Client's archive and deliver a monthly index.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V1.pdf",
+        "version_label": "V1",
+        "page": 1,
+        "clause_id": "3",
+        "quote": "The Provider will catalogue the Client's archive and deliver a monthly index.",
+        "bbox": [98, 320, 468, 337]
+      }
+    ]
+  },
+  {
+    "question_id": "Q05",
+    "question": "What fixed monthly fee does V2 specify?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "USD 4,000.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V2.pdf",
+        "version_label": "V2",
+        "page": 1,
+        "clause_id": "4",
+        "quote": "The Client will pay a fixed monthly fee of USD 4,000.",
+        "bbox": [98, 396, 361, 413]
+      }
+    ]
+  },
+  {
+    "question_id": "Q06",
+    "question": "How does the monthly service fee compare across the three versions?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "It stays at USD 4,000 in all three versions.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V1.pdf",
+        "version_label": "V1",
+        "page": 1,
+        "clause_id": "4",
+        "quote": "The Client will pay a fixed monthly fee of USD 4,000.",
+        "bbox": [98, 396, 361, 413]
+      },
+      {
+        "document_id": "service_agreement_V2.pdf",
+        "version_label": "V2",
+        "page": 1,
+        "clause_id": "4",
+        "quote": "The Client will pay a fixed monthly fee of USD 4,000.",
+        "bbox": [98, 396, 361, 413]
+      },
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 1,
+        "clause_id": "4",
+        "quote": "The Client will pay a fixed monthly fee of USD 4,000.",
+        "bbox": [98, 396, 361, 413]
+      }
+    ]
+  },
+  {
+    "question_id": "Q07",
+    "question": "When and how must the Provider send invoices under V3?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "By email on the last business day of each month.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 1,
+        "clause_id": "5.1",
+        "quote": "The Provider will email an invoice on the last business day of each month.",
+        "bbox": [98, 472, 456, 489]
+      }
+    ]
+  },
+  {
+    "question_id": "Q08",
+    "question": "How soon after receipt must an invoice be paid under V1 clause 5.2?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Within 30 days.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V1.pdf",
+        "version_label": "V1",
+        "page": 1,
+        "clause_id": "5.2",
+        "quote": "The Client must pay each invoice within 30 days of receipt.",
+        "bbox": [98, 548, 385, 565]
+      }
+    ]
+  },
+  {
+    "question_id": "Q09",
+    "question": "What payment window appears in clause 5.2 on the scanned V2 page?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Within 30 days of invoice receipt.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V2.pdf",
+        "version_label": "V2",
+        "page": 1,
+        "clause_id": "5.2",
+        "quote": "The Client must pay each invoice within 30 days of receipt.",
+        "bbox": [98, 548, 385, 565]
+      }
+    ]
+  },
+  {
+    "question_id": "Q10",
+    "question": "What does clause 5.2 alone say about payment timing in V3?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Payment is due within 45 days of invoice receipt.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 1,
+        "clause_id": "5.2",
+        "quote": "The Client must pay each invoice within 45 days of receipt.",
+        "bbox": [98, 548, 385, 565]
+      }
+    ]
+  },
+  {
+    "question_id": "Q11",
+    "question": "How did the deadline in clause 5.2 change from V1 to V3?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "It went from 30 to 45 days after invoice receipt.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V1.pdf",
+        "version_label": "V1",
+        "page": 1,
+        "clause_id": "5.2",
+        "quote": "The Client must pay each invoice within 30 days of receipt.",
+        "bbox": [98, 548, 385, 565]
+      },
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 1,
+        "clause_id": "5.2",
+        "quote": "The Client must pay each invoice within 45 days of receipt.",
+        "bbox": [98, 548, 385, 565]
+      }
+    ]
+  },
+  {
+    "question_id": "Q12",
+    "question": "Which payment method and currency does V2 require?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Bank transfer in US dollars.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V2.pdf",
+        "version_label": "V2",
+        "page": 1,
+        "clause_id": "5.3",
+        "quote": "The Client will pay by bank transfer in US dollars.",
+        "bbox": [98, 624, 342, 641]
+      }
+    ]
+  },
+  {
+    "question_id": "Q13",
+    "question": "What late fee does V1 impose and what balance is it based on?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "A one-time fee of 2% of the unpaid balance after the due date.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V1.pdf",
+        "version_label": "V1",
+        "page": 1,
+        "clause_id": "5.4",
+        "quote": "A one-time late fee of 2% applies to the unpaid balance after the due date.",
+        "bbox": [98, 700, 454, 717]
+      }
+    ]
+  },
+  {
+    "question_id": "Q14",
+    "question": "What percentage does the scanned V2 clause 5.4 charge for late payment?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "2%.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V2.pdf",
+        "version_label": "V2",
+        "page": 1,
+        "clause_id": "5.4",
+        "quote": "A one-time late fee of 2% applies to the unpaid balance after the due date.",
+        "bbox": [98, 700, 454, 717]
+      }
+    ]
+  },
+  {
+    "question_id": "Q15",
+    "question": "How often is the late fee charged under V3 and at what rate?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Once, at 5% of the unpaid balance after the due date.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 1,
+        "clause_id": "5.4",
+        "quote": "A one-time late fee of 5% applies to the unpaid balance after the due date.",
+        "bbox": [98, 700, 454, 717]
+      }
+    ]
+  },
+  {
+    "question_id": "Q16",
+    "question": "How did the late fee change from V2 to V3?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "It rose from 2% to 5% of the unpaid balance.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V2.pdf",
+        "version_label": "V2",
+        "page": 1,
+        "clause_id": "5.4",
+        "quote": "A one-time late fee of 2% applies to the unpaid balance after the due date.",
+        "bbox": [98, 700, 454, 717]
+      },
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 1,
+        "clause_id": "5.4",
+        "quote": "A one-time late fee of 5% applies to the unpaid balance after the due date.",
+        "bbox": [98, 700, 454, 717]
+      }
+    ]
+  },
+  {
+    "question_id": "Q17",
+    "question": "In V3, what file format and delivery channel are required for the index?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "A CSV file through the Client's portal.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 2,
+        "clause_id": "6",
+        "quote": "The Provider will deliver each index as a CSV file through the Client's portal.",
+        "bbox": [98, 168, 472, 185]
+      }
+    ]
+  },
+  {
+    "question_id": "Q18",
+    "question": "How long after delivery may the Client request corrections under V1?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "7 days.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V1.pdf",
+        "version_label": "V1",
+        "page": 2,
+        "clause_id": "7",
+        "quote": "The Client has 7 days after delivery to request corrections.",
+        "bbox": [98, 244, 379, 261]
+      }
+    ]
+  },
+  {
+    "question_id": "Q19",
+    "question": "Where did the V1 review clause move in V2, and did the review period change?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Clause 7 became 7.1. The period stayed at 7 days after delivery.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V1.pdf",
+        "version_label": "V1",
+        "page": 2,
+        "clause_id": "7",
+        "quote": "The Client has 7 days after delivery to request corrections.",
+        "bbox": [98, 244, 379, 261]
+      },
+      {
+        "document_id": "service_agreement_V2.pdf",
+        "version_label": "V2",
+        "page": 2,
+        "clause_id": "7.1",
+        "quote": "The Client has 7 days after delivery to request corrections.",
+        "bbox": [98, 244, 379, 261]
+      }
+    ]
+  },
+  {
+    "question_id": "Q20",
+    "question": "How long must the Provider retain work logs under V2?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "24 months after the agreement ends.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V2.pdf",
+        "version_label": "V2",
+        "page": 2,
+        "clause_id": "8",
+        "quote": "The Provider will retain work logs for 24 months after the agreement ends.",
+        "bbox": [98, 320, 458, 337]
+      }
+    ]
+  },
+  {
+    "question_id": "Q21",
+    "question": "Whose liability does V1 clause 9 limit, and to what amount?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "The Provider's total liability is capped at USD 48,000.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V1.pdf",
+        "version_label": "V1",
+        "page": 2,
+        "clause_id": "9",
+        "quote": "The Provider's total liability under this agreement is capped at USD 48,000.",
+        "bbox": [98, 396, 462, 413]
+      }
+    ]
+  },
+  {
+    "question_id": "Q22",
+    "question": "Who may terminate V3 and what notice must they give?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Either party may terminate with 60 days of written notice.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 2,
+        "clause_id": "10",
+        "quote": "Either party may terminate the agreement with 60 days of written notice.",
+        "bbox": [98, 396, 448, 413]
+      }
+    ]
+  },
+  {
+    "question_id": "Q23",
+    "question": "What information does V1 clause 11 require the parties to protect?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Each other's non-public information.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V1.pdf",
+        "version_label": "V1",
+        "page": 2,
+        "clause_id": "11",
+        "quote": "Both parties must keep each other's non-public information confidential.",
+        "bbox": [98, 548, 446, 565]
+      }
+    ]
+  },
+  {
+    "question_id": "Q24",
+    "question": "How does the confidentiality obligation in V2 compare with V1?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "The wording changes, but both parties still have to keep each other's non-public information confidential.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V1.pdf",
+        "version_label": "V1",
+        "page": 2,
+        "clause_id": "11",
+        "quote": "Both parties must keep each other's non-public information confidential.",
+        "bbox": [98, 548, 446, 565]
+      },
+      {
+        "document_id": "service_agreement_V2.pdf",
+        "version_label": "V2",
+        "page": 2,
+        "clause_id": "11",
+        "quote": "Each party must keep the other party's non-public information confidential.",
+        "bbox": [98, 472, 460, 489]
+      }
+    ]
+  },
+  {
+    "question_id": "Q25",
+    "question": "What deadline does V3 clause 12.1 specify on its own?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Within 30 days of invoice receipt.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 2,
+        "clause_id": "12.1",
+        "quote": "The Client must pay each invoice within 30 days of receipt.",
+        "bbox": [98, 548, 385, 565]
+      }
+    ]
+  },
+  {
+    "question_id": "Q26",
+    "question": "Which V3 clauses conflict about invoice payment and what does each require?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Clause 5.2 requires payment within 45 days of receipt and clause 12.1 requires it within 30 days.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 1,
+        "clause_id": "5.2",
+        "quote": "The Client must pay each invoice within 45 days of receipt.",
+        "bbox": [98, 548, 385, 565]
+      },
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 2,
+        "clause_id": "12.1",
+        "quote": "The Client must pay each invoice within 30 days of receipt.",
+        "bbox": [98, 548, 385, 565]
+      }
+    ]
+  },
+  {
+    "question_id": "Q27",
+    "question": "Do V2 clauses 5.2 and 12.1 agree on payment timing?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Yes. Both require payment within 30 days of invoice receipt.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V2.pdf",
+        "version_label": "V2",
+        "page": 1,
+        "clause_id": "5.2",
+        "quote": "The Client must pay each invoice within 30 days of receipt.",
+        "bbox": [98, 548, 385, 565]
+      },
+      {
+        "document_id": "service_agreement_V2.pdf",
+        "version_label": "V2",
+        "page": 2,
+        "clause_id": "12.1",
+        "quote": "The Client must pay each invoice within 30 days of receipt.",
+        "bbox": [98, 548, 385, 565]
+      }
+    ]
+  },
+  {
+    "question_id": "Q28",
+    "question": "What must the Provider do with personal data under V3 clause 13?",
+    "answerable": true,
+    "expected_status": "ANSWERED",
+    "expected_answer": "Encrypt personal data at rest and in transit.",
+    "expected_evidence": [
+      {
+        "document_id": "service_agreement_V3.pdf",
+        "version_label": "V3",
+        "page": 2,
+        "clause_id": "13",
+        "quote": "The Provider must encrypt personal data at rest and in transit.",
+        "bbox": [98, 624, 394, 641]
+      }
+    ]
+  },
+  {
+    "question_id": "Q29",
+    "question": "What penalty applies if the Provider delivers the index late?",
+    "answerable": false,
+    "expected_status": "CANNOT_BE_ESTABLISHED",
+    "expected_answer": "CANNOT_BE_ESTABLISHED",
+    "expected_evidence": [],
+    "searched": {
+      "topic": "late delivery penalty",
+      "version_labels": [
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "question_id": "Q30",
+    "question": "Which jurisdiction's law governs the agreement?",
+    "answerable": false,
+    "expected_status": "CANNOT_BE_ESTABLISHED",
+    "expected_answer": "CANNOT_BE_ESTABLISHED",
+    "expected_evidence": [],
+    "searched": {
+      "topic": "governing law",
+      "version_labels": [
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "question_id": "Q31",
+    "question": "What is the Provider's liability cap in V2?",
+    "answerable": false,
+    "expected_status": "CANNOT_BE_ESTABLISHED",
+    "expected_answer": "CANNOT_BE_ESTABLISHED",
+    "expected_evidence": [],
+    "searched": {
+      "topic": "liability cap",
+      "version_labels": [
+        "V2"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "question_id": "Q32",
+    "question": "Which V3 clause expressly takes precedence when the payment deadlines conflict?",
+    "answerable": false,
+    "expected_status": "CANNOT_BE_ESTABLISHED",
+    "expected_answer": "CANNOT_BE_ESTABLISHED",
+    "expected_evidence": [],
+    "searched": {
+      "topic": "priority of payment clauses",
+      "version_labels": [
+        "V3"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "question_id": "Q33",
+    "question": "What encryption algorithm does V3 mandate for personal data?",
+    "answerable": false,
+    "expected_status": "CANNOT_BE_ESTABLISHED",
+    "expected_answer": "CANNOT_BE_ESTABLISHED",
+    "expected_evidence": [],
+    "searched": {
+      "topic": "encryption algorithm",
+      "version_labels": [
+        "V3"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "question_id": "Q34",
+    "question": "What personal data encryption requirements appear in V1?",
+    "answerable": false,
+    "expected_status": "CANNOT_BE_ESTABLISHED",
+    "expected_answer": "CANNOT_BE_ESTABLISHED",
+    "expected_evidence": [],
+    "searched": {
+      "topic": "personal data encryption",
+      "version_labels": [
+        "V1"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "question_id": "Q35",
+    "question": "What email address should receive invoices under V2?",
+    "answerable": false,
+    "expected_status": "CANNOT_BE_ESTABLISHED",
+    "expected_answer": "CANNOT_BE_ESTABLISHED",
+    "expected_evidence": [],
+    "searched": {
+      "topic": "invoice email address",
+      "version_labels": [
+        "V2"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "question_id": "Q36",
+    "question": "What bank account number should the Client use for V3 payments?",
+    "answerable": false,
+    "expected_status": "CANNOT_BE_ESTABLISHED",
+    "expected_answer": "CANNOT_BE_ESTABLISHED",
+    "expected_evidence": [],
+    "searched": {
+      "topic": "bank account number",
+      "version_labels": [
+        "V3"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "question_id": "Q37",
+    "question": "What discount does V1 offer for early payment?",
+    "answerable": false,
+    "expected_status": "CANNOT_BE_ESTABLISHED",
+    "expected_answer": "CANNOT_BE_ESTABLISHED",
+    "expected_evidence": [],
+    "searched": {
+      "topic": "early payment discount",
+      "version_labels": [
+        "V1"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "question_id": "Q38",
+    "question": "How long is the automatic renewal period under V2?",
+    "answerable": false,
+    "expected_status": "CANNOT_BE_ESTABLISHED",
+    "expected_answer": "CANNOT_BE_ESTABLISHED",
+    "expected_evidence": [],
+    "searched": {
+      "topic": "automatic renewal period",
+      "version_labels": [
+        "V2"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "question_id": "Q39",
+    "question": "What insurance coverage amount does V3 require from the Provider?",
+    "answerable": false,
+    "expected_status": "CANNOT_BE_ESTABLISHED",
+    "expected_answer": "CANNOT_BE_ESTABLISHED",
+    "expected_evidence": [],
+    "searched": {
+      "topic": "insurance coverage",
+      "version_labels": [
+        "V3"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "question_id": "Q40",
+    "question": "Which city is designated for arbitration in V1?",
+    "answerable": false,
+    "expected_status": "CANNOT_BE_ESTABLISHED",
+    "expected_answer": "CANNOT_BE_ESTABLISHED",
+    "expected_evidence": [],
+    "searched": {
+      "topic": "arbitration venue",
+      "version_labels": [
+        "V1"
+      ],
+      "pages": [
+        1,
+        2
+      ]
+    }
+  }
+]

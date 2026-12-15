@@ -1,0 +1,16 @@
+/.venv/
+/storage/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/frontend/node_modules/
+/frontend/.next/
+/frontend/test-results/
+/frontend/playwright-report/

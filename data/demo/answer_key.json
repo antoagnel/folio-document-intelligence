@@ -1,0 +1,307 @@
+{
+  "items": [
+    {
+      "id": "payment_term",
+      "clause_pair": {
+        "v_from": "V1",
+        "v_to": "V3"
+      },
+      "change_type": "substantive",
+      "category": "payment",
+      "severity": "High",
+      "explanation": "Clause 5.2 increases the payment window from 30 to 45 days after receipt.",
+      "evidence": [
+        {
+          "document_id": "service_agreement_V1.pdf",
+          "version_label": "V1",
+          "page": 1,
+          "clause_id": "5.2",
+          "quote": "The Client must pay each invoice within 30 days of receipt.",
+          "bbox": [98, 548, 385, 565]
+        },
+        {
+          "document_id": "service_agreement_V3.pdf",
+          "version_label": "V3",
+          "page": 1,
+          "clause_id": "5.2",
+          "quote": "The Client must pay each invoice within 45 days of receipt.",
+          "bbox": [98, 548, 385, 565]
+        }
+      ]
+    },
+    {
+      "id": "late_fee",
+      "clause_pair": {
+        "v_from": "V2",
+        "v_to": "V3"
+      },
+      "change_type": "substantive",
+      "category": "payment",
+      "severity": "High",
+      "explanation": "Clause 5.4 raises the one-time late fee from 2% to 5% of the unpaid balance.",
+      "evidence": [
+        {
+          "document_id": "service_agreement_V2.pdf",
+          "version_label": "V2",
+          "page": 1,
+          "clause_id": "5.4",
+          "quote": "A one-time late fee of 2% applies to the unpaid balance after the due date.",
+          "bbox": [98, 700, 454, 717]
+        },
+        {
+          "document_id": "service_agreement_V3.pdf",
+          "version_label": "V3",
+          "page": 1,
+          "clause_id": "5.4",
+          "quote": "A one-time late fee of 5% applies to the unpaid balance after the due date.",
+          "bbox": [98, 700, 454, 717]
+        }
+      ],
+      "terms": [
+        {
+          "name": "late_fee",
+          "value": 2,
+          "unit": "%",
+          "normalised_value": 0.02,
+          "clause_id": "5.4",
+          "version_label": "V2",
+          "evidence": [
+            {
+              "document_id": "service_agreement_V2.pdf",
+              "version_label": "V2",
+              "page": 1,
+              "clause_id": "5.4",
+              "quote": "A one-time late fee of 2% applies to the unpaid balance after the due date.",
+              "bbox": [98, 700, 454, 717]
+            }
+          ]
+        },
+        {
+          "name": "late_fee",
+          "value": 5,
+          "unit": "%",
+          "normalised_value": 0.05,
+          "clause_id": "5.4",
+          "version_label": "V3",
+          "evidence": [
+            {
+              "document_id": "service_agreement_V3.pdf",
+              "version_label": "V3",
+              "page": 1,
+              "clause_id": "5.4",
+              "quote": "A one-time late fee of 5% applies to the unpaid balance after the due date.",
+              "bbox": [98, 700, 454, 717]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liability_cap",
+      "clause_pair": {
+        "v_from": "V1",
+        "v_to": "V2"
+      },
+      "change_type": "removed",
+      "category": "liability",
+      "severity": "High",
+      "explanation": "The USD 48,000 cap in V1 clause 9 disappears in V2.",
+      "evidence": [
+        {
+          "document_id": "service_agreement_V1.pdf",
+          "version_label": "V1",
+          "page": 2,
+          "clause_id": "9",
+          "quote": "The Provider's total liability under this agreement is capped at USD 48,000.",
+          "bbox": [98, 396, 462, 413]
+        }
+      ],
+      "searched": {
+        "topic": "liability cap",
+        "version_labels": [
+          "V2",
+          "V3"
+        ],
+        "pages": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "confidentiality",
+      "clause_pair": {
+        "v_from": "V1",
+        "v_to": "V2"
+      },
+      "change_type": "reworded",
+      "category": "confidentiality",
+      "severity": "Low",
+      "explanation": "Clause 11 keeps the same mutual duty to protect non-public information.",
+      "evidence": [
+        {
+          "document_id": "service_agreement_V1.pdf",
+          "version_label": "V1",
+          "page": 2,
+          "clause_id": "11",
+          "quote": "Both parties must keep each other's non-public information confidential.",
+          "bbox": [98, 548, 446, 565]
+        },
+        {
+          "document_id": "service_agreement_V2.pdf",
+          "version_label": "V2",
+          "page": 2,
+          "clause_id": "11",
+          "quote": "Each party must keep the other party's non-public information confidential.",
+          "bbox": [98, 472, 460, 489]
+        }
+      ]
+    },
+    {
+      "id": "data_protection",
+      "clause_pair": {
+        "v_from": "V2",
+        "v_to": "V3"
+      },
+      "change_type": "added",
+      "category": "data protection",
+      "severity": "High",
+      "explanation": "V3 introduces clause 13 requiring encryption of personal data at rest and in transit.",
+      "evidence": [
+        {
+          "document_id": "service_agreement_V3.pdf",
+          "version_label": "V3",
+          "page": 2,
+          "clause_id": "13",
+          "quote": "The Provider must encrypt personal data at rest and in transit.",
+          "bbox": [98, 624, 394, 641]
+        }
+      ],
+      "searched": {
+        "topic": "data protection",
+        "version_labels": [
+          "V1",
+          "V2"
+        ],
+        "pages": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "payment_conflict",
+      "type": "contradiction",
+      "description": "V3 clause 5.2 gives 45 days from receipt while clause 12.1 gives 30 days for the same invoices.",
+      "evidence": [
+        {
+          "document_id": "service_agreement_V3.pdf",
+          "version_label": "V3",
+          "page": 1,
+          "clause_id": "5.2",
+          "quote": "The Client must pay each invoice within 45 days of receipt.",
+          "bbox": [98, 548, 385, 565]
+        },
+        {
+          "document_id": "service_agreement_V3.pdf",
+          "version_label": "V3",
+          "page": 2,
+          "clause_id": "12.1",
+          "quote": "The Client must pay each invoice within 30 days of receipt.",
+          "bbox": [98, 548, 385, 565]
+        }
+      ]
+    },
+    {
+      "id": "governing_law",
+      "type": "missing_information",
+      "expected_result": "Flag the missing governing law clause in each version.",
+      "searched": {
+        "topic": "governing law",
+        "version_labels": [
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "evidence": []
+    },
+    {
+      "id": "renumbering",
+      "clause_pair": {
+        "v_from": "V1",
+        "v_to": "V2"
+      },
+      "change_type": "unchanged",
+      "category": "review",
+      "severity": "Low",
+      "explanation": "Align V1 clause 7 with V2 clause 7.1. Only the number changes.",
+      "evidence": [
+        {
+          "document_id": "service_agreement_V1.pdf",
+          "version_label": "V1",
+          "page": 2,
+          "clause_id": "7",
+          "quote": "The Client has 7 days after delivery to request corrections.",
+          "bbox": [98, 244, 379, 261]
+        },
+        {
+          "document_id": "service_agreement_V2.pdf",
+          "version_label": "V2",
+          "page": 2,
+          "clause_id": "7.1",
+          "quote": "The Client has 7 days after delivery to request corrections.",
+          "bbox": [98, 244, 379, 261]
+        }
+      ]
+    },
+    {
+      "id": "scanned_page",
+      "type": "ocr",
+      "image": "service_agreement_V2_page_1.png",
+      "expected_result": "Run OCR on V2 page 1 and include an OCR confidence warning on findings based on that page.",
+      "evidence": [
+        {
+          "document_id": "service_agreement_V2.pdf",
+          "version_label": "V2",
+          "page": 1,
+          "clause_id": "5.2",
+          "quote": "The Client must pay each invoice within 30 days of receipt.",
+          "bbox": [98, 548, 385, 565]
+        },
+        {
+          "document_id": "service_agreement_V2.pdf",
+          "version_label": "V2",
+          "page": 1,
+          "clause_id": "5.4",
+          "quote": "A one-time late fee of 2% applies to the unpaid balance after the due date.",
+          "bbox": [98, 700, 454, 717]
+        }
+      ]
+    },
+    {
+      "id": "late_delivery_penalty",
+      "type": "unanswerable",
+      "question_id": "Q29",
+      "question": "What penalty applies if the Provider delivers the index late?",
+      "expected_status": "CANNOT_BE_ESTABLISHED",
+      "searched": {
+        "topic": "late delivery penalty",
+        "version_labels": [
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "evidence": []
+    }
+  ]
+}

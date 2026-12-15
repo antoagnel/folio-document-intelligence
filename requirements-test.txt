@@ -1,0 +1,4 @@
+-r requirements.txt
+-r requirements-demo.txt
+httpx2==2.18.1
+playwright==1.66.0
