@@ -84,7 +84,7 @@ abstention precision/recall; retrieval recall@k; change-detection F1 vs answer k
 - Answer-key results reported honestly, including failures and limitations.
 - README with setup, architecture diagram, API docs, evaluation report, and "How this was built" (AI-agent workflow).
 - `docker compose up` runs the full app.
-- Footer badge "Built with AI agents" and AGENT_LOG.md complete.
+- AGENT_LOG.md complete.
 
 ## 11. Milestones
 F0 foundation + demo data; F1 backend + upload; F2 parsing/OCR/tables; F3 clauses/chunks/embeddings; F4 RAG + abstention;
