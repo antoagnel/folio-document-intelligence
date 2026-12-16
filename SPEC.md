@@ -82,9 +82,9 @@ abstention precision/recall; retrieval recall@k; change-detection F1 vs answer k
 - All seven expected deliverables exist and run.
 - All Tier 1 innovations implemented and tested; Tier 2 as time permits.
 - Answer-key results reported honestly, including failures and limitations.
-- README with setup, architecture diagram, API docs, evaluation report, and "How this was built" (AI-agent workflow).
+- README with setup, architecture diagram, API docs, evaluation report, and development notes.
 - `docker compose up` runs the full app.
-- AGENT_LOG.md complete.
+- Maintain a changelog and verification record.
 
 ## 11. Milestones
 F0 foundation + demo data; F1 backend + upload; F2 parsing/OCR/tables; F3 clauses/chunks/embeddings; F4 RAG + abstention;

@@ -13,5 +13,5 @@
 | frontend/smoke.py | Isolated production Chrome checks |
 | backend/, tests/ | Python API, analysis pipeline and pytest suite |
 | data/demo/, eval/ | Fixtures, gold questions, benchmark and reports |
-| docs/, AGENT_LOG.md | Technical reference, historical results and decisions |
+| docs/, CHANGELOG.md | Technical reference, historical results and decisions |
 | storage/ | Ignored originals, derived files, databases, caches and optional local screenshots |

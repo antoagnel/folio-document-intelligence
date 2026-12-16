@@ -1,4 +1,4 @@
-# Document Intelligence Agent
+# Folio | Document intelligence for contract review
 
 [Project guide](PROJECT_MASTER.md) · [UI design system](UI_DESIGN_SYSTEM.md) · [Changelog](CHANGELOG.md)
 
@@ -57,7 +57,7 @@ npm.cmd --prefix frontend run dev -- --hostname 127.0.0.1
 
 Open [Folio](http://127.0.0.1:3000) and click **Load demo data**. The three PDF agreements go through upload, parsing and indexing. The first model load may take several minutes. Expand a library row for metadata and page previews. Use revision selectors to control comparison order. Click a citation to highlight its source. Word and Excel use logical text pages.
 
-Next.js proxies requests to `http://127.0.0.1:8000`. Set `API_URL` in the frontend process to change it. The F08 dashboard uses read-only API routes for demo PDFs, index status, keyword and semantic searches, and rendered PNG pages.
+Next.js proxies requests to `http://127.0.0.1:8000`. Set `API_URL` in the frontend process to change it. The dashboard uses read-only API routes for demo PDFs, index status, keyword and semantic searches, and rendered PNG pages.
 
 For the browser smoke test, install `requirements-test.txt` and Chrome, then run the following from the repository root. The test starts temporary servers and stores test documents separately. Set `SMOKE_MODEL` to a local Sentence Transformers model path to override the default.
 
@@ -109,7 +109,7 @@ The defaults use `storage/documents.db` and `storage/originals/<id>.<extension>`
 
 ## Parse an upload
 
-In Swagger, copy the upload's `id` into **POST /documents/{id}/parse** and click **Execute**. Try the [V2 PDF](data/demo/service_agreement_V2.pdf). Page 1 uses OCR and page 2 uses native text. The server updates the document's page count and OCR confidence. Existing F01 databases gain a JSON `pages.layout` column at startup.
+In Swagger, copy the upload's `id` into **POST /documents/{id}/parse** and click **Execute**. Try the [V2 PDF](data/demo/service_agreement_V2.pdf). Page 1 uses OCR and page 2 uses native text. The server updates the document's page count and OCR confidence. Existing databases gain a JSON `pages.layout` column at startup.
 
 The [Python parser](backend/parsing/__init__.py) also exposes `parse_document(path, output)` for a local file and a dedicated output directory. The API stores rendered PNGs and embedded images under `storage/parsed/<id>/`. Image paths are relative to that directory.
 
@@ -143,7 +143,7 @@ For **POST /extract**, supply a self-contained JSON Schema 2020-12 object withou
 
 Evidence keys use JSON pointers such as `/monthly_fee`. Extraction uses known metadata, labeled values and numeric terms. Unsupported required fields or schema violations return `CANNOT_BE_ESTABLISHED`. Invalid schemas return 422.
 
-The F07 router accepts **POST /query** with a `question` and returns `route` and `result`. Try `{"question":"What changed between V1 and V3?"}` after indexing both revisions. Comparison returns the full comparison for the requested versions. Supply ordered `document_ids` for ambiguous labels. Extraction questions also require `schema`. The original **POST /qa** remains available for direct lookup.
+The router accepts **POST /query** with a `question` and returns `route` and `result`. Try `{"question":"What changed between V1 and V3?"}` after indexing both revisions. Comparison returns the full comparison for the requested versions. Supply ordered `document_ids` for ambiguous labels. Extraction questions also require `schema`. The original **POST /qa** remains available for direct lookup.
 
 ## Index a parsed document
 
@@ -177,7 +177,7 @@ Upload, parse and index each version, then send its actual document ID in chrono
 
 The response lists adjacent clause pairs by severity, including unchanged and renumbered clauses. Supply just V1 and V3 for a direct comparison. Each term row has a `values` array in request order. A null cell means no matching term was extracted. Percentages are normalized to fractions. Office terms retain empty boxes for logical pages.
 
-The [F05 comparison code](backend/compare/) combines printed numbers, headings, text similarity and mean chunk embeddings. The default mock uses deterministic fallback rules. Model-suggested methods must occur in a source quote, and a model judgment cannot override numeric differences. Severity is rule-based. Run `python -m pytest tests/test_compare.py -qs` for demo precision and recall.
+The [comparison code](backend/compare/) combines printed numbers, headings, text similarity and mean chunk embeddings. The default mock uses deterministic fallback rules. Model-suggested methods must occur in a source quote, and a model judgment cannot override numeric differences. Severity is rule-based. Run `python -m pytest tests/test_compare.py -qs` for demo precision and recall.
 
 ## Export an analysis report
 
@@ -187,7 +187,7 @@ In Swagger, use **POST /analysis/report** with the same ordered document IDs as 
 {"document_ids": ["id-for-V1", "id-for-V2", "id-for-V3"], "document_type": "service_agreement"}
 ```
 
-The F06 report ranks findings by severity. Numeric checks compare values in matching text contexts within a revision. Each verified contradiction cites at least two passages. Missing checklist items show the indexed pages and clauses searched with `CANNOT_BE_ESTABLISHED`. Added and removed clauses identify the other revision searched. Keyword searches can miss unusual phrasing.
+The report ranks findings by severity. Numeric checks compare values in matching text contexts within a revision. Each verified contradiction cites at least two passages. Missing checklist items show the indexed pages and clauses searched with `CANNOT_BE_ESTABLISHED`. Added and removed clauses identify the other revision searched. Keyword searches can miss unusual phrasing.
 
 Set `CHECKLISTS` in the environment to a JSON mapping of document types to topics. The default service agreement checklist covers governing law, termination notice, liability cap, payment terms, confidentiality and dispute resolution. Set `OCR_WARNING_THRESHOLD` between 0 and 1 to change the default 0.97 warning threshold. Warnings use cited OCR lines and pages, including scanned pages searched for missing information.
 
@@ -199,7 +199,7 @@ With the project virtual environment active and `requirements-test.txt` installe
 python -m eval.run
 ```
 
-The F09 runner starts FastAPI in process. It indexes the three PDFs in a temporary library, sends every gold question to `/qa` and compares adjacent versions through `/compare`. Your uploads stay separate. On first use it downloads BGE-M3 and the Qwen2.5 0.5B Instruct judge to the storage model cache. Allow several GB of disk and RAM. Set `EMBEDDING_MODEL` and `EVAL_JUDGE_MODEL` to compatible local directories for offline use. The judge uses a chat template and single-token Yes and No choices. No document text leaves the machine with the default configuration.
+The runner starts FastAPI in process. It indexes the three PDFs in a temporary library, sends every gold question to `/qa` and compares adjacent versions through `/compare`. Your uploads stay separate. On first use it downloads BGE-M3 and the Qwen2.5 0.5B Instruct judge to the storage model cache. Allow several GB of disk and RAM. Set `EMBEDDING_MODEL` and `EVAL_JUDGE_MODEL` to compatible local directories for offline use. The judge uses a chat template and single-token Yes and No choices. No document text leaves the machine with the default configuration.
 
 Open **Evaluation** in Folio after a run. `GET /evaluations` returns the latest report and available UTC run IDs. Use `?run_id=...` for a previous run. Each run writes a Markdown file under `eval/reports/` and one SQLite EvalResult per question containing both outputs. The first row also holds the summary. Temporary document IDs refer to the isolated run.
 
@@ -244,8 +244,6 @@ The pipeline abstained on 24 answerable questions. Its perfect citation score co
 
 This is a local, single-workspace application. Anyone with API access can read or delete documents. Upload checks and prompt filtering reduce risk but cannot guarantee safe parsing or detect every malicious instruction. Use trusted inputs and review the source evidence. OCR is English-only. Exports support JSON, Markdown and PDF. Classification, topic matching and risk scoring are heuristic.
 
-## How this was built
+## Development and verification
 
-The human-directed Codex agent workflow divides the [specification](SPEC.md) into fragments F00–F11. For each step the agent reads the [rules](AGENTS.md), follows one prompt, adds tests, records results and proposes a commit. Human review at each step covers the diff, test output and demo behavior. The [agent log](AGENT_LOG.md) records agent work and limitations. It does not certify human sign-off.
-
-F00–F03 cover fixtures, ingestion, parsing and indexing. F04–F07 cover Q&A, comparison, analysis and document APIs. F08–F09 add the dashboard and evaluation. F10 (Tamil and DOCX export) has no prompt or implementation entry in this checkout. F11 covers hardening, packaging, verification and disclosure.
+The [project specification](SPEC.md) defines the source contracts and planted revisions. The [technical guide](docs/TECHNICAL_DOCUMENTATION.md) explains the implementation. To reproduce the checks, run the Python suite, build the frontend and run the browser smoke test against the isolated demo library. See the [test record](docs/TEST_RESULTS.md) for measured results and outstanding checks.

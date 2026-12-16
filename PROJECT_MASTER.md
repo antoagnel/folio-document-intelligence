@@ -4,7 +4,7 @@ Folio is a local document review workspace. A typical review starts with uploadi
 
 ## Working agreement
 
-Read [AGENTS.md](AGENTS.md), [SPEC.md](SPEC.md), [frontend guidance](frontend/AGENTS.md), the [design system](UI_DESIGN_SYSTEM.md) and [handoff](AGENT_HANDOFF.md) before editing. Check Git status and the actual route components. Preserve existing uncommitted work. The user removed the historical prompts directory. Consult the [agent log](AGENT_LOG.md) for past decisions.
+Read the [project specification](SPEC.md) and [design system](UI_DESIGN_SYSTEM.md) before editing. Check Git status and the relevant components. Preserve existing uncommitted work and record significant changes in the changelog.
 
 - [Run and evaluate](README.md)
 - [Architecture](ARCHITECTURE.md) and [file map](PROJECT_STRUCTURE.md)

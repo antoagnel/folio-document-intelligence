@@ -21,7 +21,7 @@ SQLAlchemy registered ten tables in the inspected application, grouped below by 
 - Contracts for analysis use `evidence`, `answers`, `changes`, `contradictions` and `terms`.
 - Evaluation uses `eval_results` keyed by run ID and question ID.
 
-The implementation follows the contracts in [SPEC section 7](../SPEC.md#7-shared-data-contracts). The agent rules refer to section 5, which describes judging signals.
+The implementation follows the contracts in [SPEC section 7](../SPEC.md#7-shared-data-contracts).
 
 ## Source integrity and review
 
@@ -34,7 +34,7 @@ The implementation follows the contracts in [SPEC section 7](../SPEC.md#7-shared
 
 ## Security review
 
-| Area | Controls checked in F11 | Residual exposure |
+| Area | Controls checked | Residual exposure |
 | --- | --- | --- |
 | Upload | The proxy streams requests. The API limits POST bytes to the configured file limit plus 64 KiB, then checks exact file size, filename, suffix, MIME and format structure. The default file limit is 20 MiB. | A small compressed document can still be expensive to process. There is no per-user quota. |
 | Office | Reject over 10,000 ZIP entries, over 128 MiB declared expansion, ambiguous or unsafe names, VBA project names and macro content types. Manifest and main root checks use defused XML. Spreadsheet formulas stay as strings with external workbook links and VBA disabled. | The checks do not inspect every embedded format or certify files as malware-free. |
